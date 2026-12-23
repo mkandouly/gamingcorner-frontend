@@ -57,12 +57,12 @@ export default function Footer() {
           <p>© {currentYear} Gaming Corner. All rights reserved.</p>
 
           <a
-            href="https://www.instagram.com/vexcode.lb"
+            href="https://outspec.dev"
             target="_blank"
             rel="noopener noreferrer"
             className="font-medium text-indigo-600 dark:text-indigo-400 hover:underline transition-all"
           >
-            Powered by VexCode
+            Powered by OutSpec
           </a>
         </div>
       </div>
